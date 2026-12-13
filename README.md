@@ -8,6 +8,18 @@ https://github.com/user-attachments/assets/74e8a051-8bce-4154-ac7e-cc36668956bf
 
 Trillion Labs Hackathon Track 1에서 개발하는 프로토타입입니다. [대회 안내](https://hackathon.trillionlabs.co/)
 
+## 문서 안내
+
+처음 방문했다면 [효자손 Wiki 홈](https://github.com/Bungeo-BeanOrCream/Hyojason/wiki)에서 전체 문서 목차를 볼 수 있습니다.
+
+| 찾는 내용 | 읽을 문서 |
+| --- | --- |
+| 효자손이 하는 일과 지원하는 앱 | [제품과 지원 범위](https://github.com/Bungeo-BeanOrCream/Hyojason/wiki/Product-and-Scope) |
+| 앱 설치부터 두 에뮬레이터로 통화하기까지 | [시작하기](https://github.com/Bungeo-BeanOrCream/Hyojason/wiki/Getting-Started) |
+| 앱·서버·모델의 연결 구조와 노드별 역할 | [아키텍처와 계약](https://github.com/Bungeo-BeanOrCream/Hyojason/wiki/Architecture-and-Contracts) · [노드 참조](https://github.com/Bungeo-BeanOrCream/Hyojason/wiki/Node-Reference) |
+| Zoro-1 판단과 Android 화면 안내가 동작하는 방식 | [판단 에이전트](https://github.com/Bungeo-BeanOrCream/Hyojason/wiki/Decision-Agent) · [Android 화면 안내](https://github.com/Bungeo-BeanOrCream/Hyojason/wiki/Android-Guidance) |
+| 시연 순서, 테스트 기준, 배포 절차 | [검증과 시연](https://github.com/Bungeo-BeanOrCream/Hyojason/wiki/Verification-and-Demo) · [운영과 기여](https://github.com/Bungeo-BeanOrCream/Hyojason/wiki/Operations-and-Contributing) |
+
 ## 안내 미리보기
 
 가족이 통화 중 설정 앱을 눌러 달라고 말한 예시입니다. 오른쪽 화면에서는 상단 안내문으로 앱 이름을 확인하고, 빨간 테두리가 생긴 **설정(Settings)** 아이콘을 직접 누를 수 있습니다.
